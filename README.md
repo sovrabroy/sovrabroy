@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Sovrab Roy 👋
 
-<!--
-**sovrabroy/sovrabroy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Linux System Administrator & Server Engineer from Bangladesh.
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- Linux Server Administration
+- Docker & Containers
+- Cloud Infrastructure
+- NGINX & Apache
+- cPanel/WHM
+- Server Security
+- Monitoring & Optimization
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Currently Working On
+- Linux server hardening
+- Docker deployments
+- Cloud infrastructure optimization
+- Hosting performance tuning
+
+🌐 Website: https://sovrabroy.online
+💼 LinkedIn: https://linkedin.com/in/sovrabroy
