@@ -1,38 +1,27 @@
-# Hi, I'm Sovrab Roy 👋
+# Sovrab Roy
 
-Linux System Administrator & Server Engineer from Bangladesh.
+**Linux System Administrator & Server Engineer** — 6+ years managing 50+ production servers at 99.9% uptime.
 
-## 🔧 Skills
-- Linux Server Administration
-- Docker & Containers
-- Cloud Infrastructure
-- NGINX & Apache
-- cPanel/WHM
-- Server Security
-- Monitoring & Optimization
+I fix WHM/cPanel, VPS and Linux servers: migrations, malware cleanup, performance tuning, email deliverability, Docker and networking.
 
-## 🚀 Currently Working On
-- Linux server hardening
-- Docker deployments
-- Cloud infrastructure optimization
-- Hosting performance tuning
+## What I work with
 
-🌐 Website: https://sovrabroy.online
-💼 LinkedIn: https://linkedin.com/in/sovrabroy
+- WHM/cPanel, LiteSpeed, CloudLinux
+- Linux (AlmaLinux, Ubuntu, Debian), NGINX, Apache, MySQL/MariaDB
+- Docker, VPS hardening, Fail2ban, firewalld/nftables
+- DNS, SPF/DKIM/DMARC, server monitoring and incident response
 
-## 📊 GitHub Stats
+## Writing
 
-![Sovrab Roy's GitHub stats](https://github-readme-stats.vercel.app/api?username=sovrabroy&show_icons=true&theme=dark)
+Daily field notes from production servers:
 
-## ⚡ Technologies
+- DEV.to: [dev.to/sovrab](https://dev.to/sovrab)
+- Hashnode: [sovrab.hashnode.dev](https://sovrab.hashnode.dev)
 
-![Linux](https://img.shields.io/badge/Linux-Expert-blue)
-![Docker](https://img.shields.io/badge/Docker-Containers-blue)
-![NGINX](https://img.shields.io/badge/NGINX-Performance-green)
-![cPanel](https://img.shields.io/badge/cPanel-WHM-orange)
+## Find me
 
-## 🌐 Connect With Me
+- Website: [sovrabroy.online](https://sovrabroy.online)
+- LinkedIn: [linkedin.com/in/sovrabroy](https://www.linkedin.com/in/sovrabroy/)
+- Fiverr: [fiverr.com/souravroy815](https://www.fiverr.com/souravroy815)
 
-💼 Fiverr: https://fiverr.com/souravroy815  
-🌍 Website: https://sovrabroy.online  
-💼 LinkedIn: https://linkedin.com/in/sovrabroy
+> Server down, hacked, or slow? That is my day job.
